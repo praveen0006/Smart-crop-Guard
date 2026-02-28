@@ -1,0 +1,14 @@
+# Datasets
+/Thermal Dogs and People.v6-raw-images_autoorient.multiclass/
+/yolo_thermal_dataset/
+/thermal_images_to_label/
+/yolo_detection_dataset/
+
+# YOLO Runs & Model Weights
+/runs/
+*.pt
+
+# Python Caches
+__pycache__/
+*.pyc
+*.mp4
